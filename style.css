@@ -8,9 +8,10 @@
     --accent: #00e5ff;
     --accent2: #7c3aed;
     --text: #e8e8f0;
-    --muted: #6b6b80;
+    --muted: #9a9ab0;
     --font-head: 'Syne', sans-serif;
     --font-mono: 'DM Mono', monospace;
+    --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   }
 
   html { scroll-behavior: smooth; }
@@ -18,34 +19,13 @@
   body {
     background: var(--bg);
     color: var(--text);
-    font-family: var(--font-mono);
-    font-size: 15px;
+    font-family: var(--font-body);
+    font-size: 16px;
     line-height: 1.7;
     overflow-x: hidden;
-    cursor: none;
   }
 
-  /* Custom cursor */
-  .cursor {
-    position: fixed;
-    width: 10px; height: 10px;
-    background: var(--accent);
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 9999;
-    transition: transform 0.1s;
-    mix-blend-mode: screen;
-  }
-  .cursor-ring {
-    position: fixed;
-    width: 36px; height: 36px;
-    border: 1px solid var(--accent);
-    border-radius: 50%;
-    pointer-events: none;
-    z-index: 9998;
-    transition: all 0.15s ease;
-    opacity: 0.5;
-  }
+
 
   /* Grid noise texture overlay */
   body::before {
@@ -81,7 +61,7 @@
   .nav-links a {
     color: var(--muted);
     text-decoration: none;
-    font-size: 0.75rem;
+    font-size: 0.8rem;
     letter-spacing: 2px;
     text-transform: uppercase;
     transition: color 0.2s;
@@ -130,7 +110,7 @@
   .hero-content { position: relative; z-index: 2; max-width: 800px; }
   .hero-tag {
     display: inline-block;
-    font-size: 0.7rem;
+    font-size: 0.78rem;
     letter-spacing: 3px;
     text-transform: uppercase;
     color: var(--accent);
@@ -161,12 +141,13 @@
     opacity: 0;
   }
   .hero-bio {
-    font-size: 0.9rem;
+    font-size: 1.05rem;
     color: var(--muted);
-    max-width: 520px;
+    max-width: 540px;
     margin-bottom: 2.5rem;
     animation: fadeUp 0.8s 0.3s ease forwards;
     opacity: 0;
+    line-height: 1.75;
   }
   .hero-btns {
     display: flex; gap: 1rem; flex-wrap: wrap;
@@ -175,15 +156,15 @@
   }
   .btn {
     display: inline-block;
-    padding: 0.75rem 2rem;
+    padding: 0.85rem 2rem;
     font-family: var(--font-mono);
-    font-size: 0.75rem;
+    font-size: 0.8rem;
     letter-spacing: 2px;
     text-transform: uppercase;
     text-decoration: none;
     border-radius: 2px;
     transition: all 0.25s;
-    cursor: none;
+    cursor: pointer;
   }
   .btn-primary {
     background: var(--accent);
@@ -198,13 +179,12 @@
   .btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 
   .hero-stats {
-    position: absolute; right: 5vw; bottom: 4rem;
     display: flex; gap: 3rem;
+    margin-top: 3.5rem;
     animation: fadeUp 0.8s 0.5s ease forwards;
     opacity: 0;
-    z-index: 2;
   }
-  .stat-item { text-align: center; }
+  .stat-item { text-align: inherit; }
   .stat-num {
     font-family: var(--font-head);
     font-size: 2.2rem;
@@ -212,7 +192,7 @@
     color: var(--accent);
     display: block;
   }
-  .stat-label { font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+  .stat-label { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
 
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(20px); }
@@ -222,7 +202,7 @@
   /* SECTIONS */
   section { padding: 6rem 5vw; }
   .section-label {
-    font-size: 0.65rem;
+    font-size: 0.78rem;
     letter-spacing: 4px;
     text-transform: uppercase;
     color: var(--accent);
@@ -245,7 +225,7 @@
     gap: 4rem;
     align-items: start;
   }
-  .about-text p { color: var(--muted); margin-bottom: 1rem; font-size: 0.9rem; }
+  .about-text p { color: var(--muted); margin-bottom: 1rem; font-size: 1rem; line-height: 1.75; }
   .about-info-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -257,13 +237,13 @@
     padding: 0.75rem 1rem;
     border-radius: 4px;
   }
-  .info-label { font-size: 0.6rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
-  .info-value { font-size: 0.8rem; color: var(--text); margin-top: 0.2rem; }
+  .info-label { font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+  .info-value { font-size: 0.92rem; color: var(--text); margin-top: 0.2rem; }
 
   /* SKILLS */
   .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
     gap: 1.5rem;
   }
   .skill-card {
@@ -288,7 +268,7 @@
   .skill-card:hover::before { transform: scaleX(1); }
   .skill-card:hover { border-color: rgba(0,229,255,0.2); transform: translateY(-4px); }
   .skill-cat {
-    font-size: 0.65rem;
+    font-size: 0.78rem;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: var(--accent);
@@ -299,7 +279,7 @@
     background: rgba(0,229,255,0.06);
     border: 1px solid rgba(0,229,255,0.15);
     color: var(--text);
-    font-size: 0.72rem;
+    font-size: 0.82rem;
     padding: 0.25rem 0.65rem;
     border-radius: 2px;
     letter-spacing: 0.5px;
@@ -308,7 +288,7 @@
   /* PROJECTS */
   .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
     gap: 1.5rem;
   }
   .project-card {
@@ -347,17 +327,18 @@
     position: relative; z-index: 1;
   }
   .project-desc {
-    font-size: 0.82rem;
+    font-size: 0.95rem;
     color: var(--muted);
     margin-bottom: 1.25rem;
     position: relative; z-index: 1;
+    line-height: 1.7;
   }
   .project-tech { display: flex; flex-wrap: wrap; gap: 0.4rem; position: relative; z-index: 1; }
   .tech-pill {
     background: rgba(124,58,237,0.12);
     border: 1px solid rgba(124,58,237,0.25);
     color: #a78bfa;
-    font-size: 0.68rem;
+    font-size: 0.76rem;
     padding: 0.2rem 0.6rem;
     border-radius: 20px;
   }
@@ -387,16 +368,16 @@
     border-radius: 50%;
     box-shadow: 0 0 10px var(--accent);
   }
-  .timeline-date { font-size: 0.68rem; letter-spacing: 2px; color: var(--accent); margin-bottom: 0.4rem; text-transform: uppercase; }
+  .timeline-date { font-size: 0.78rem; letter-spacing: 2px; color: var(--accent); margin-bottom: 0.4rem; text-transform: uppercase; }
   .timeline-title { font-family: var(--font-head); font-size: 1.1rem; font-weight: 700; margin-bottom: 0.2rem; }
-  .timeline-sub { font-size: 0.78rem; color: var(--muted); margin-bottom: 0.5rem; }
-  .timeline-body { font-size: 0.82rem; color: var(--muted); }
+  .timeline-sub { font-size: 0.88rem; color: var(--muted); margin-bottom: 0.5rem; }
+  .timeline-body { font-size: 0.95rem; color: var(--muted); }
   .timeline-grade {
     display: inline-block;
     background: rgba(0,229,255,0.08);
     border: 1px solid rgba(0,229,255,0.2);
     color: var(--accent);
-    font-size: 0.68rem;
+    font-size: 0.78rem;
     padding: 0.15rem 0.6rem;
     border-radius: 20px;
     margin-top: 0.5rem;
@@ -426,16 +407,16 @@
     flex-shrink: 0;
     color: var(--accent);
   }
-  .contact-label { font-size: 0.65rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
-  .contact-value { font-size: 0.85rem; color: var(--text); }
+  .contact-label { font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+  .contact-value { font-size: 0.95rem; color: var(--text); }
   .contact-form { display: flex; flex-direction: column; gap: 1rem; }
   .form-input, .form-textarea {
     background: var(--card);
     border: 1px solid var(--border);
     color: var(--text);
     padding: 0.85rem 1rem;
-    font-family: var(--font-mono);
-    font-size: 0.82rem;
+    font-family: var(--font-body);
+    font-size: 1rem;
     border-radius: 4px;
     outline: none;
     transition: border-color 0.2s;
@@ -455,16 +436,16 @@
     flex-wrap: wrap;
     gap: 1rem;
   }
-  footer p { font-size: 0.72rem; color: var(--muted); }
+  footer p { font-size: 0.82rem; color: var(--muted); }
   footer span { color: var(--accent); }
 
   /* scroll reveal */
-  .reveal {
+  .js .reveal {
     opacity: 0;
     transform: translateY(30px);
     transition: opacity 0.7s ease, transform 0.7s ease;
   }
-  .reveal.visible {
+  .js .reveal.visible {
     opacity: 1;
     transform: none;
   }
@@ -551,25 +532,29 @@
   /* Links inside cards and contact details */
   .info-value a, .contact-value a {
     color: inherit;
-    text-decoration: none;
-    transition: color 0.2s;
+    text-decoration: underline;
+    text-decoration-color: rgba(0,229,255,0.4);
+    text-underline-offset: 4px;
+    transition: color 0.2s, text-decoration-color 0.2s;
   }
-  .info-value a:hover, .contact-value a:hover { color: var(--accent); }
+  .info-value a:hover, .contact-value a:hover { color: var(--accent); text-decoration-color: var(--accent); }
   .project-link {
-    display: inline-block;
-    margin-top: 1.25rem;
+    display: inline-flex; align-items: center;
+    min-height: 44px;
+    margin-top: 0.5rem;
     position: relative; z-index: 1;
     color: var(--accent);
-    font-size: 0.72rem;
+    font-size: 0.85rem;
     letter-spacing: 1px;
-    text-decoration: none;
-    border-bottom: 1px solid rgba(0,229,255,0.3);
-    transition: border-color 0.2s;
+    text-decoration: underline;
+    text-decoration-color: rgba(0,229,255,0.4);
+    text-underline-offset: 5px;
+    transition: text-decoration-color 0.2s;
   }
-  .project-link:hover { border-color: var(--accent); }
+  .project-link:hover { text-decoration-color: var(--accent); }
 
   /* Contact form status line */
-  .form-status { font-size: 0.75rem; color: var(--muted); min-height: 1.2rem; }
+  .form-status { font-size: 0.85rem; color: var(--muted); min-height: 1.2rem; }
 
   /* Mobile menu button */
   .nav-toggle {
@@ -577,8 +562,8 @@
     flex-direction: column;
     justify-content: center;
     gap: 5px;
-    width: 40px; height: 40px;
-    padding: 0 9px;
+    width: 44px; height: 44px;
+    padding: 0 11px;
     background: transparent;
     border: 1px solid var(--border);
     border-radius: 4px;
@@ -605,8 +590,75 @@
     .hero-stats { gap: 1.5rem; }
   }
 
-  /* Touch screens: no custom cursor */
-  @media (hover: none), (pointer: coarse) {
-    body, .btn { cursor: auto; }
-    .cursor, .cursor-ring { display: none; }
+  /* ---------- v3 additions ---------- */
+  /* labels, tags and buttons stay monospace; running text is sans-serif */
+  .hero-tag, .section-label, .nav-links a, .stat-label, .info-label, .skill-cat, .tag,
+  .tech-pill, .timeline-date, .timeline-grade, .contact-label, .form-label, .project-link, .btn {
+    font-family: var(--font-mono);
+  }
+
+  .section-alt { background: var(--surface); }
+  .span-2 { grid-column: span 2; }
+  .col-heading {
+    font-family: var(--font-head);
+    font-size: 1rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 2rem;
+  }
+  .contact-intro { color: var(--muted); font-size: 1rem; margin-bottom: 2rem; }
+
+  .contact-icon svg {
+    width: 20px; height: 20px;
+    fill: none; stroke: currentColor; stroke-width: 1.8;
+    stroke-linecap: round; stroke-linejoin: round;
+  }
+
+  .form-field { display: flex; flex-direction: column; gap: 0.4rem; }
+  .form-label { font-size: 0.72rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
+  .btn-submit { border: none; width: fit-content; cursor: pointer; }
+
+  .timeline-list { list-style: none; margin-top: 0.4rem; }
+  .timeline-list li {
+    position: relative;
+    padding-left: 1.2rem;
+    margin-bottom: 0.4rem;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .timeline-list li::before { content: '›'; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+  .project-title, .timeline-title { line-height: 1.3; }
+
+  /* keyboard focus */
+  a:focus-visible, button:focus-visible, .btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+  .form-input:focus-visible, .form-textarea:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .skip-link {
+    position: fixed; left: 1rem; top: -4rem;
+    z-index: 2000;
+    background: var(--accent); color: #000;
+    padding: 0.7rem 1.2rem;
+    font-family: var(--font-mono); font-size: 0.8rem; letter-spacing: 1px;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: top 0.15s;
+  }
+  .skip-link:focus { top: 1rem; }
+
+  /* respect "reduce motion" */
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-delay: 0s !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
   }
