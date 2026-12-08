@@ -545,3 +545,22 @@
     justify-content: center;
   }
 }
+  /* Links inside cards and contact details */
+  .info-value a, .contact-value a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .info-value a:hover, .contact-value a:hover { color: var(--accent); }
+  .project-link {
+    display: inline-block;
+    margin-top: 1.25rem;
+    position: relative; z-index: 1;
+    color: var(--accent);
+    font-size: 0.72rem;
+    letter-spacing: 1px;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(0,229,255,0.3);
+    transition: border-color 0.2s;
+  }
+  .project-link:hover { border-color: var(--accent); }
