@@ -662,3 +662,10 @@
       scroll-behavior: auto !important;
     }
   }
+
+  /* contact form feedback */
+  .form-status.success { color: var(--accent); }
+  .form-status.error { color: #ff8a8a; }
+  .form-status a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+  .btn-submit:disabled { opacity: 0.6; cursor: wait; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
