@@ -3,7 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Md. Shakil Hossain – Full Stack Web Developer</title>
+<title>Md. Shakil Hossain – ASP.NET Core Developer</title>
+<meta name="description" content="Md. Shakil Hossain, ASP.NET Core Developer in Dhaka, Bangladesh. Projects and experience with C#, ASP.NET Core, Angular, React, and SQL Server.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Md. Shakil Hossain – ASP.NET Core Developer">
+<meta property="og:description" content="Projects and experience with C#, ASP.NET Core, Angular, React, and SQL Server.">
+<meta property="og:url" content="https://shakils1999.github.io/portfolio/">
+<meta property="og:image" content="https://shakils1999.github.io/portfolio/Images/APF.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230a0a0f'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%2300e5ff'%3ESH%3C/text%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 
@@ -16,7 +23,8 @@
 <!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">S.HOSSAIN</a>
-  <ul class="nav-links">
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
+  <ul class="nav-links" id="navLinks">
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#projects">Projects</a></li>
@@ -33,11 +41,12 @@
   <div class="hero-content">
     <div class="hero-tag">// Available for opportunities</div>
     <h1 class="hero-name">MD.<br><span>SHAKIL</span><br>HOSSAIN</h1>
-    <p class="hero-title">Full Stack Web Developer</p>
-    <p class="hero-bio">Full Stack Web Developer specializing in ASP.NET Core, C#, Angular, REST API, and SQL Server. I build responsive, scalable, and maintainable web applications with clean frontend and backend integration.</p>
+    <p class="hero-title">ASP.NET Core Developer</p>
+    <p class="hero-bio">ASP.NET Core Developer working with C#, ASP.NET Core, Angular, React, REST APIs, and SQL Server. I build responsive, scalable, and maintainable web applications with clean frontend and backend integration.</p>
     <div class="hero-btns">
       <a href="#projects" class="btn btn-primary">View Projects</a>
       <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      <a href="Md_Shakil_Hossain_CV.pdf" class="btn btn-ghost" download>Download CV</a>
     </div>
 
   </div>
@@ -62,8 +71,8 @@
       <span class="stat-label">CGPA</span>
     </div>
     <div class="stat-item">
-      <span class="stat-num">B+</span>
-      <span class="stat-label">Blood Group</span>
+      <span class="stat-num">8</span>
+      <span class="stat-label">Months Experience</span>
     </div>
   </div>
 </section>
@@ -74,15 +83,11 @@
   <h2 class="section-title">About <span>Me</span></h2>
   <div class="about-grid reveal">
     <div class="about-text">
-      <p>I'm an ASP.NET & C# Developer based in Mirpur, Dhaka. I completed my B.Sc. in Computer Science and Engineering from World University of Bangladesh, and have hands-on experience through internships and professional courses in .NET development.</p>
+      <p>I'm an ASP.NET Core Developer based in Mirpur, Dhaka. I completed my B.Sc. in Computer Science and Engineering from World University of Bangladesh, and have hands-on experience through internships and professional courses in .NET development.</p>
       <p>I completed the IsDB-BISEW IT Scholarship Programme in web application development using ASP.NET (Jul 2025 – Jan 2026), and then worked as a Junior Software Developer at Janos Sofsys Engineering Limited (Mar 2026 – Oct 2026).</p>
       <p>I'm well organized, capable of working under pressure, and a quick learner who is always ready to adapt to new technologies.</p>
     </div>
     <div class="about-info-grid">
-      <div class="info-item">
-        <div class="info-label">Date of Birth</div>
-        <div class="info-value">03 Jan 1999</div>
-      </div>
       <div class="info-item">
         <div class="info-label">Nationality</div>
         <div class="info-value">Bangladeshi</div>
@@ -90,10 +95,6 @@
       <div class="info-item">
         <div class="info-label">Location</div>
         <div class="info-value">Mirpur 12, Dhaka</div>
-      </div>
-      <div class="info-item">
-        <div class="info-label">Religion</div>
-        <div class="info-value">Islam</div>
       </div>
       <div class="info-item">
         <div class="info-label">English</div>
@@ -117,44 +118,54 @@
   <h2 class="section-title">Core <span>Skills</span></h2>
   <div class="skills-grid reveal">
     <div class="skill-card">
-      <div class="skill-cat">Microsoft Technologies</div>
+      <div class="skill-cat">Backend &amp; .NET</div>
       <div class="skill-tags">
         <span class="tag">C#</span>
         <span class="tag">ASP.NET Core</span>
         <span class="tag">ASP.NET MVC</span>
         <span class="tag">Web API</span>
+        <span class="tag">Entity Framework Core</span>
+        <span class="tag">ADO.NET</span>
+        <span class="tag">JWT Authentication</span>
+        <span class="tag">Clean Architecture</span>
+        <span class="tag">xUnit</span>
+        <span class="tag">Node.js</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">Frontend</div>
+      <div class="skill-tags">
         <span class="tag">Angular</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-cat">Development Tools</div>
-      <div class="skill-tags">
-        <span class="tag">Visual Studio</span>
-        <span class="tag">VS Code</span>
-        <span class="tag">SQL Server</span>
-        <span class="tag">Entity Framework</span>
-      </div>
-    </div>
-    <div class="skill-card">
-      <div class="skill-cat">Scripting & Markup</div>
-      <div class="skill-tags">
+        <span class="tag">React</span>
+        <span class="tag">Next.js</span>
         <span class="tag">JavaScript</span>
         <span class="tag">TypeScript</span>
         <span class="tag">jQuery</span>
-        <span class="tag">Node.js</span>
         <span class="tag">Ajax</span>
         <span class="tag">JSON</span>
         <span class="tag">HTML5</span>
         <span class="tag">CSS3</span>
         <span class="tag">Bootstrap</span>
+        <span class="tag">Razor Views</span>
       </div>
     </div>
     <div class="skill-card">
       <div class="skill-cat">Database</div>
       <div class="skill-tags">
         <span class="tag">SQL Server</span>
-        <span class="tag">Entity Framework Core</span>
-        <span class="tag">Razor View Engine</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">MongoDB</span>
+      </div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-cat">Tools</div>
+      <div class="skill-tags">
+        <span class="tag">Visual Studio</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">SSMS</span>
+        <span class="tag">Git &amp; GitHub</span>
+        <span class="tag">Postman</span>
+        <span class="tag">Swagger</span>
       </div>
     </div>
   </div>
@@ -201,9 +212,11 @@
       <h3 class="project-title">Employee Management System</h3>
       <p class="project-desc">A single-page web application to manage employee profiles, departments, designations, and salaries. Implemented full CRUD operations with RESTful APIs and Angular services for efficient data communication. Designed responsive, user-friendly UI using Angular components and forms.</p>
       <div class="project-tech">
+        <span class="tech-pill">ASP.NET Core Web API</span>
         <span class="tech-pill">Angular</span>
-        <span class="tech-pill">RESTful API</span>
         <span class="tech-pill">TypeScript</span>
+        <span class="tech-pill">SQL Server</span>
+        <span class="tech-pill">EF Core</span>
       </div>
       <a class="project-link" href="https://github.com/ShakilS1999/EmployeeProject" target="_blank" rel="noopener">View on GitHub &rarr;</a>
     </div>
@@ -309,7 +322,7 @@
         <div class="contact-icon">📞</div>
         <div>
           <div class="contact-label">Phone</div>
-          <div class="contact-value">+880 1309 175 315</div>
+          <div class="contact-value"><a href="tel:+8801309175315">+880 1309 175 315</a></div>
         </div>
       </div>
       <div class="contact-item">
@@ -319,21 +332,36 @@
           <div class="contact-value">Mirpur 12, Dhaka, Bangladesh</div>
         </div>
       </div>
+      <div class="contact-item">
+        <div class="contact-icon">💻</div>
+        <div>
+          <div class="contact-label">GitHub</div>
+          <div class="contact-value"><a href="https://github.com/ShakilS1999" target="_blank" rel="noopener">github.com/ShakilS1999</a></div>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-icon">🔗</div>
+        <div>
+          <div class="contact-label">LinkedIn</div>
+          <div class="contact-value"><a href="https://www.linkedin.com/in/md-shakil-hossain-dev" target="_blank" rel="noopener">linkedin.com/in/md-shakil-hossain-dev</a></div>
+        </div>
+      </div>
     </div>
-    <div class="contact-form">
-      <input type="text" class="form-input" placeholder="Your Name">
-      <input type="email" class="form-input" placeholder="Your Email">
-      <input type="text" class="form-input" placeholder="Subject">
-      <textarea class="form-textarea" placeholder="Your Message"></textarea>
-      <button class="btn btn-primary" style="border: none; width: fit-content;" onclick="alert('Message sent! (Connect this form to a backend to make it functional)')">Send Message</button>
-    </div>
+    <form class="contact-form" id="contactForm">
+      <input type="text" class="form-input" name="name" placeholder="Your Name" required>
+      <input type="email" class="form-input" name="email" placeholder="Your Email" required>
+      <input type="text" class="form-input" name="subject" placeholder="Subject">
+      <textarea class="form-textarea" name="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn btn-primary" style="border: none; width: fit-content;">Send Message</button>
+      <p class="form-status" id="formStatus" aria-live="polite"></p>
+    </form>
   </div>
 </section>
 
 <!-- FOOTER -->
 <footer>
-  <p>© 2025 <span>Md. Shakil Hossain</span>. All rights reserved.</p>
-  <p>Built with <span>♥</span> — ASP.NET & C# Developer</p>
+  <p>© 2026 <span>Md. Shakil Hossain</span>. All rights reserved.</p>
+  <p>Built with <span>♥</span> — ASP.NET Core Developer</p>
 </footer>
 <script src="script.js"></script>
 </body>

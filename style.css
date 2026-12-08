@@ -528,20 +528,23 @@
 /* মোবাইল রেসপন্সিভ */
 @media (max-width: 992px) {
   .hero {
-    flex-direction: column-reverse; /* মোবাইলে ছবি উপরে চলে যাবে */
+    flex-direction: column; /* মোবাইলে ছবি উপরে, তারপর নাম, শেষে সংখ্যা */
     text-align: center;
-    padding-top: 10rem;
+    padding-top: 7rem;
   }
+  .hero-image-container { order: -1; }
   .hero-content {
     margin-top: 3rem;
   }
+  .hero-bio { margin-left: auto; margin-right: auto; }
+  .hero-btns { justify-content: center; }
   .hero-img-wrapper {
     width: 250px;
     height: 250px;
   }
   .hero-stats {
     position: static;
-    margin-top: 2rem;
+    margin-top: 3rem;
     justify-content: center;
   }
 }
@@ -564,3 +567,46 @@
     transition: border-color 0.2s;
   }
   .project-link:hover { border-color: var(--accent); }
+
+  /* Contact form status line */
+  .form-status { font-size: 0.75rem; color: var(--muted); min-height: 1.2rem; }
+
+  /* Mobile menu button */
+  .nav-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px; height: 40px;
+    padding: 0 9px;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  .nav-toggle span { display: block; height: 2px; background: var(--accent); transition: transform 0.2s, opacity 0.2s; }
+  .nav-toggle.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-toggle.open span:nth-child(2) { opacity: 0; }
+  .nav-toggle.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  @media (max-width: 768px) {
+    .nav-toggle { display: flex; }
+    .nav-links {
+      position: absolute;
+      top: 100%; left: 0; right: 0;
+      flex-direction: column;
+      gap: 0;
+      padding: 0.5rem 5vw 1rem;
+      background: rgba(10,10,15,0.97);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a { display: block; padding: 0.85rem 0; font-size: 0.8rem; }
+    .hero-stats { gap: 1.5rem; }
+  }
+
+  /* Touch screens: no custom cursor */
+  @media (hover: none), (pointer: coarse) {
+    body, .btn { cursor: auto; }
+    .cursor, .cursor-ring { display: none; }
+  }
